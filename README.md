@@ -1,6 +1,6 @@
-# Alex Morgan — Nuxt personal profile
+# Eric Ranch — Nuxt personal profile
 
-A responsive two-page personal website built with **Nuxt 4**, **Vue 3**, and **Tailwind CSS 4**. Alex Morgan is a fictional, editable sample identity; the education, location, languages, and email are examples.
+A responsive two-page personal website built with **Nuxt 4**, **Vue 3**, and **Tailwind CSS 4**. 
 
 ## Run locally
 

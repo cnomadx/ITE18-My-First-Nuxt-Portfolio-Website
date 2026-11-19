@@ -3,8 +3,7 @@ node_modules/
 .output/
 dist
 .openai/
-.env
-.env.*
 !.env.example
 *.log
 .DS_Store
+config.bat
