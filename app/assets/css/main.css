@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 100 1000; font-display: swap; src: url('/fonts/dm-sans.ttf') format('truetype'); }
+
+@theme { --font-sans: 'DM Sans', sans-serif; }
+:root { --paper: #f7f6f2; --ink: #282c29; --muted: #73766f; --blue: #4359cf; --line: #dfdfd7; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+::selection { background: #d8defb; }
+a, button { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+.brand-mark { color: #fff; background: var(--blue); font-family: Georgia, serif; font-style: italic; }
+.nav-menu { border: 1px solid var(--line); }
+.nav-link { color: var(--muted); transition: background .18s, color .18s; }
+.nav-link:hover { color: var(--ink); background: #eeeee7; }
+.nav-link.is-active { background: #fff; color: var(--ink); box-shadow: 0 1px 4px #252c2910; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.serif-accent { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-style: italic; }
+.primary-link { background: var(--blue); color: #fff; transition: background .18s, transform .18s; }
+.primary-link:hover { background: #3449bb; transform: translateY(-2px); }
+.soft-card { background: #fffefa; border: 1px solid var(--line); }
+.skip-link { position: absolute; top: -100px; left: 20px; z-index: 10; padding: 12px 20px; background: var(--blue); color: white; border-radius: 10px; }
+.skip-link:focus { top: 10px; }
+.portrait-frame { background: #e6e9dc; position: relative; }
+.portrait-frame::before { content: ''; position: absolute; inset: 15px; border: 1px solid #929b7f40; border-radius: 150px 150px 22px 22px; pointer-events: none; }
+.tag { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; font-size: 12px; color: #5f645c; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
